@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(PYTHONPATH='D:/CaiYan/Recruitment Agent/backend' python -c ' *)",
+      "Bash(.venv/Scripts/python -m pip install -r backend/requirements.txt -q)",
+      "Bash(.venv/Scripts/python -c ' *)",
+      "Bash(.venv/Scripts/python -c \"import sys; sys.path.insert\\(0, 'backend'\\); from app.main import app; print\\('OK'\\)\")",
+      "Bash(.venv/Scripts/python -c \"import sys; sys.path.insert\\(0, 'backend'\\); from app.main import app; from app.services.agent_service import agent_service; print\\('stream_full_analysis:', hasattr\\(agent_service, 'stream_full_analysis'\\)\\); print\\('OK'\\)\")",
+      "Bash(.venv/Scripts/python -c \"import sys; sys.path.insert\\(0, 'backend'\\); from app.main import app; print\\('Backend OK'\\)\")",
+      "Bash(npx vite *)",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(curl -s http://127.0.0.1:8000/api/jobs)",
+      "Bash(curl -s http://127.0.0.1:8000/docs)",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('app/services/agent_service.py', doraise=True\\)\")",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('app/routers/agent.py', doraise=True\\)\")"
+    ]
+  }
+}

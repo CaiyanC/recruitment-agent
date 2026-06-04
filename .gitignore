@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pdf
+recruitment_agent.db
+**/recruitment_agent.db
+backend_uploads/
+**/backend_uploads/
+node_modules/
+dist/
+.env

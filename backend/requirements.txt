@@ -1,0 +1,16 @@
+fastapi==0.115.8
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pydantic==2.10.6
+pydantic-settings==2.7.1
+sqlmodel==0.0.22
+SQLAlchemy==2.0.38
+PyPDF2==3.0.1
+python-docx==1.1.2
+python-dotenv==1.0.1
+httpx==0.28.1
+openai==1.61.1
+pytest==8.3.4
+Pillow==11.1.0
+pytesseract==0.3.13
+PyMuPDF==1.25.3
